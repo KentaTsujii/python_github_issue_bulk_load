@@ -1,0 +1,2 @@
+# python_github_issue_bulk_load
+githubにissueをまとめて登録するスクリプト
